@@ -204,8 +204,16 @@ Chart Types
   - Gallery
     - https://plot.ly/~chriddyp/631 but without lines
 
+- Statistical
+  - Quantile plot
+  - Control charts
+  - Kernel density (1d)
+  - Kernel density (2d)
 
-- Functions
+- Vector fields and quiver plots
+  - (Chelsea is experimenting with adding these to plotly.tools)
+
+- Functions and SymPy
 
 - Style Guide
   - When to use line shapes
