@@ -4,208 +4,208 @@ Getting Started
 - Making your first chart
 - Editing your graph in the web-app
 - Advanced:
-- - Dictionaries, list comprehension (spectral box plots)
+  - Dictionaries, list comprehension (spectral box plots)
 
 Chart Types
 
 - Line and Scatter
 
-- - Simple
-- - - Basic Line
-- - - Line and Scatter (+ mode)
-- - - Names (+ name)
-- - - Scatter (+ Marker object)
-- - - Line (+ Line object)
-- - - Line + Scatter (Line + Marker)
-- - - Maybe gallery example (Title + Layout)
+  - Simple
+    - Basic Line
+    - Line and Scatter (+ mode)
+    - Names (+ name)
+    - Scatter (+ Marker object)
+    - Line (+ Line object)
+    - Line + Scatter (Line + Marker)
+    - Maybe gallery example (Title + Layout)
 
-- - - Floating Footer: Pretty, Line Shapes, Line Symbol
+    - Floating Footer: Pretty, Line Shapes, Line Symbol
 
-- - Advanced
-- - - Symbols
-- - - Line Shape Options
-- - - Line dash
-- - - Text (hover)
-- - - Text (shown)
-- - - Data gaps
+  - Advanced
+    - Symbols
+    - Line Shape Options
+    - Line dash
+    - Text (hover)
+    - Text (shown)
+    - Data gaps
 
-- - Gallery
-- - - Gorgeous scatter (+ Layout + Real data)
-- - - Gorgeous line (+ Layout + Real data)
-- - - Gorgeous time series
+  - Gallery
+    - Gorgeous scatter (+ Layout + Real data)
+    - Gorgeous line (+ Layout + Real data)
+    - Gorgeous time series
 
 - Bars
-- - Simple
-- - - Single
-- - - Multiple Bars (Grouped)
-- - - Stacked
-- - - Horizontal
-- - - + Marker Colors + Name
+  - Simple
+    - Single
+    - Multiple Bars (Grouped)
+    - Stacked
+    - Horizontal
+    - + Marker Colors + Name
 
-- - Advanced
-- - - Text (Hover) + Layout
-- - - Text (With Annotations)
-- - - Text Angle
-- - - Individual bar colors
+  - Advanced
+    - Text (Hover) + Layout
+    - Text (With Annotations)
+    - Text Angle
+    - Individual bar colors
 
-- - Gallery
-- - - Quartile bar chart (First trace has 0 opacity)
-- - - US Export
-- - - Mixed bar + scatter
-- - - Sequential color scale
-- - - Example that adds up to 100%: https://plot.ly/~Dreamshot/440
-- - - Un-toggled legend entries (visible: legendonly): https://plot.ly/~Dreamshot/440
-- - - https://plot.ly/~Dreamshot/113.png
-- - - Super minimal example: https://speakerdeck.com/cherdarchuk/remove-to-improve-the-data-ink-ratio?slide=35
+  - Gallery
+    - Quartile bar chart (First trace has 0 opacity)
+    - US Export
+    - Mixed bar + scatter
+    - Sequential color scale
+    - Example that adds up to 100%: https://plot.ly/~Dreamshot/440
+    - Un-toggled legend entries (visible: legendonly): https://plot.ly/~Dreamshot/440
+    - https://plot.ly/~Dreamshot/113.png
+    - Super minimal example: https://speakerdeck.com/cherdarchuk/remove-to-improve-the-data-ink-ratio?slide=35
 
 - Box
-- - Simple
-- - - Basic
-- - - Basic + Name + Color (Marker)
-- - - Horizontal
-- - - Underlying Data
-- - - Grouped
+  - Simple
+    - Basic
+    - Basic + Name + Color (Marker)
+    - Horizontal
+    - Underlying Data
+    - Grouped
 
-- - Advanced
-- - - Outliers
-- - - Suspected Outliers
-- - - Mean + Standard Deviation
+  - Advanced
+    - Outliers
+    - Suspected Outliers
+    - Mean + Standard Deviation
 
-- - Gallery
-- - - ...
-- - - Illustrating outliers with many traces?
-- - - Highlighting some boxes?
-- - - Lines are means
-- - - https://plot.ly/~nsj/20/monthly-average-temperatures-at-rdu.png
+  - Gallery
+    - ...
+    - Illustrating outliers with many traces?
+    - Highlighting some boxes?
+    - Lines are means
+    - https://plot.ly/~nsj/20/monthly-average-temperatures-at-rdu.png
 
 - Bubble Charts
-- - Simple
-- - - Marker Size
-- - - + Color
-- - - + Text
+  - Simple
+    - Marker Size
+    - + Color
+    - + Text
 
-- - Advanced
-- - - Size ref
-- - - Size ref example #2
-- - - All attributes that can be lists (Symbols, Lines in Markers)
+  - Advanced
+    - Size ref
+    - Size ref example #2
+    - All attributes that can be lists (Symbols, Lines in Markers)
 
-- - Gallery
-- - - plot.ly/~alexhp/68
-- - - Hans rosling
+  - Gallery
+    - plot.ly/~alexhp/68
+    - Hans rosling
 
 - Contours
-- - Simple
-- - - Contour(z=z)
-- - - +X, +Y
-- - - +Colorscale - Explain which colorscales are available
+  - Simple
+    - Contour(z=z)
+    - +X, +Y
+    - +Colorscale - Explain which colorscales are available
 
-- - Advanced Contour
-- - - Manual/custom contours: size, range,
-- - - y0/dy??
-- - - Data gaps
+  - Advanced Contour
+    - Manual/custom contours: size, range,
+    - y0/dy??
+    - Data gaps
 
-- - Advanced Styling
-- - - Smoothing
-- - - Heatmap w Lines
-- - - Lines
-- - - Custom colorscales
+  - Advanced Styling
+    - Smoothing
+    - Heatmap w Lines
+    - Lines
+    - Custom colorscales
 
-- - Colorbar
-- - - Positioning
-- - - Titles
-- - - Size
-- - - Colorbar Ticks
+  - Colorbar
+    - Positioning
+    - Titles
+    - Size
+    - Colorbar Ticks
 
-- - Gallery
-- - - All of the colorscales (using subplots): https://plot.ly/~chris/8523.png
+  - Gallery
+    - All of the colorscales (using subplots): https://plot.ly/~chris/8523.png
 
-- - Floating Footer
-- - - 2D Histogram Contour
+  - Floating Footer
+    - 2D Histogram Contour
 
 - Area Plots
-- - Simple
-- - - 3 Traces: tonexty, tonexty, tozeroy
-- - - Stacked data: https://plot.ly/~chris/9301
-- - - Nonstacked data? Any good examples?
-- - - mode="none" - no lines
+  - Simple
+    - 3 Traces: tonexty, tonexty, tozeroy
+    - Stacked data: https://plot.ly/~chris/9301
+    - Nonstacked data? Any good examples?
+    - mode="none" - no lines
 
-- - Advanced
-- - - Everything in Line+Scatter's Advanced, but with fill
+  - Advanced
+    - Everything in Line+Scatter's Advanced, but with fill
 
-- - Gallery
-- - - Alternatives to area charts: http://darkhorseanalytics.com/blog/
-- - - ...
+  - Gallery
+    - Alternatives to area charts: http://darkhorseanalytics.com/blog/
+    - ...
 
 - Error Bars
-- - Simple
-- - - Everything that we already have
-- - Gallery
-- - - 0 width bars: https://plot.ly/~chriddyp/674/wind-speed-in-laurel-ne.png
-- - - ...
+  - Simple
+    - Everything that we already have
+  - Gallery
+    - 0 width bars: https://plot.ly/~chriddyp/674/wind-speed-in-laurel-ne.png
+    - ...
 
 - Heatmaps
-- - Simple
-- - - Basic
-- - - +X, +Y (numerical)
-- - - +X, +Y (categorical)
-- - - Colorscale
+  - Simple
+    - Basic
+    - +X, +Y (numerical)
+    - +X, +Y (categorical)
+    - Colorscale
 
-- - Advanced Contour
-- - - Manual range
-- - - Data gaps
+  - Advanced Contour
+    - Manual range
+    - Data gaps
 
-- - Advanced Styling
-- - - Custom colorscales
+  - Advanced Styling
+    - Custom colorscales
 
-- - Colorbar
-- - - Positioning
-- - - Titles
-- - - Size
-- - - Colorbar Ticks
+  - Colorbar
+    - Positioning
+    - Titles
+    - Size
+    - Colorbar Ticks
 
-- - Gallery
-- - - All of the colorscales (using subplots): https://plot.ly/~chris/8523.png
+  - Gallery
+    - All of the colorscales (using subplots): https://plot.ly/~chris/8523.png
 
 - Histograms
-- - Simple
-- - - Basic
-- - - Text data
-- - - Horizontal
-- - - Overlaid
-- - - Overlaid + Name
-- - - + Marker (colors)
-- - - + Title(s)
+  - Simple
+    - Basic
+    - Text data
+    - Horizontal
+    - Overlaid
+    - Overlaid + Name
+    - + Marker (colors)
+    - + Title(s)
 
-- - Advanced
-- - - Stacked (with example of what type of data this is useful for)
-- - - manual binning (XBins)
-- - - Count types (percent, count, density)
+  - Advanced
+    - Stacked (with example of what type of data this is useful for)
+    - manual binning (XBins)
+    - Count types (percent, count, density)
 
-- - Gallery
-- - - ...
+  - Gallery
+    - ...
 
 
 - 2D Histograms
-- - Simple
-- - - Basic
-- - - 2dHistogramContour
-- - - Colorscale
+  - Simple
+    - Basic
+    - 2dHistogramContour
+    - Colorscale
 
-- - Advanced
-- - - Binning
-- - - Custom colorscales
+  - Advanced
+    - Binning
+    - Custom colorscales
 
-- - Colorbar
-- - - Positioning
-- - - Titles
-- - - Size
-- - - Colorbar Ticks
+  - Colorbar
+    - Positioning
+    - Titles
+    - Size
+    - Colorbar Ticks
 
-- - Gallery
-- - - https://plot.ly/~chriddyp/631 but without lines
+  - Gallery
+    - https://plot.ly/~chriddyp/631 but without lines
 
 
 - Functions
 
 - Style Guide
-- - When to use line shapes
+  - When to use line shapes
