@@ -1,33 +1,33 @@
 Python
 
 Getting Started
-- Making your first chart
-- Editing your graph in the web-app
+- [ ] Making your first chart
+- [ ] Editing your graph in the web-app
 - Advanced:
-  - Dictionaries, list comprehension (spectral box plots)
+  - [ ] Dictionaries, list comprehension (spectral box plots)
 
 Chart Types
 
-- Line and Scatter
+- [ ] Line and Scatter
 
   - Simple
-    - Basic Line
-    - Line and Scatter (+ mode)
-    - Names (+ name)
-    - Scatter (+ Marker object)
-    - Line (+ Line object)
-    - Line + Scatter (Line + Marker)
-    - Maybe gallery example (Title + Layout)
+    - [ ] Basic Line
+    - [ ] Line and Scatter (+ mode)
+    - [ ] Names (+ name)
+    - [ ] Scatter (+ Marker object)
+    - [ ] Line (+ Line object)
+    - [ ] Line + Scatter (Line + Marker)
+    - [ ] Maybe gallery example (Title + Layout)
 
-    - Floating Footer: Pretty, Line Shapes, Line Symbol
+    - [ ] Floating Footer: Pretty, Line Shapes, Line Symbol
 
   - Advanced
-    - Symbols
-    - Line Shape Options
-    - Line dash
-    - Text (hover)
-    - Text (shown)
-    - Data gaps
+    - [ ] Symbols
+    - [ ] Line Shape Options
+    - [ ] Line dash
+    - [ ] Text (hover)
+    - [ ] Text (shown)
+    - [ ] Data gaps
 
   - Gallery
     - Gorgeous scatter (+ Layout + Real data)
