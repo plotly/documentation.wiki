@@ -1,7 +1,7 @@
 Python
 
 Getting Started
-- [] Making your first chart
+- [ ] Making your first chart
 - [ ] Editing your graph in the web-app
 - Advanced:
   - [ ] Dictionaries, list comprehension (spectral box plots)
