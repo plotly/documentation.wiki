@@ -11,23 +11,23 @@ Chart Types
 - [ ] Line and Scatter
 
   - Simple
-    - [ ] Basic Line
-    - [ ] Line and Scatter (+ mode)
-    - [ ] Names (+ name)
-    - [ ] Scatter (+ Marker object)
-    - [ ] Line (+ Line object)
-    - [ ] Line + Scatter (Line + Marker)
-    - [ ] Maybe gallery example (Title + Layout)
+    - [x] Basic Line
+    - [x] Line and Scatter (+ mode)
+    - [x] Names (+ name)
+    - [x] Scatter (+ Marker object)
+    - [x] Line (+ Line object)
+    - [x] Line + Scatter (Line + Marker)
+    - [x] Maybe gallery example (Title + Layout)
 
     - [ ] Floating Footer: Pretty, Line Shapes, Line Symbol
 
   - Advanced
-    - [ ] Symbols
-    - [ ] Line Shape Options
-    - [ ] Line dash
-    - [ ] Text (hover)
-    - [ ] Text (shown)
-    - [ ] Data gaps
+    - [x] Symbols
+    - [x] Line Shape Options
+    - [x] Line dash
+    - [x] Text (hover)
+    - [x] Text (shown)
+    - [x] Data gaps
 
   - Gallery
     - Gorgeous scatter (+ Layout + Real data)
@@ -36,17 +36,17 @@ Chart Types
 
 - Bars
   - Simple
-    - Single
-    - Multiple Bars (Grouped)
-    - Stacked
-    - Horizontal
-    - + Marker Colors + Name
+    -[x] Single
+    -[x] Multiple Bars (Grouped)
+    -[x] Stacked
+    -[x] Horizontal
+    -[x] + Marker Colors + Name
 
   - Advanced
-    - Text (Hover) + Layout
-    - Text (With Annotations)
-    - Text Angle
-    - Individual bar colors
+    -[x] Text (Hover) + Layout
+    -[x] Text (With Annotations)
+    -[x] Text Angle
+    -[x] Individual bar colors
 
   - Gallery
     - Quartile bar chart (First trace has 0 opacity)
