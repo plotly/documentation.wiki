@@ -36,17 +36,17 @@ Chart Types
 
 - Bars
   - Simple
-    -[x] Single
-    -[x] Multiple Bars (Grouped)
-    -[x] Stacked
-    -[x] Horizontal
-    -[x] + Marker Colors + Name
+    - [x] Single
+    - [x] Multiple Bars (Grouped)
+    - [x] Stacked
+    - [x] Horizontal
+    - [x] + Marker Colors + Name
 
   - Advanced
-    -[x] Text (Hover) + Layout
-    -[x] Text (With Annotations)
-    -[x] Text Angle
-    -[x] Individual bar colors
+    - [x] Text (Hover) + Layout
+    - [x] Text (With Annotations)
+    - [x] Text Angle
+    - [x] Individual bar colors
 
   - Gallery
     - Quartile bar chart (First trace has 0 opacity)
