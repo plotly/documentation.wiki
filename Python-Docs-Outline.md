@@ -30,8 +30,8 @@ Chart Types
     - [x] Data gaps
 
   - Gallery
-    -[x] Gorgeous scatter (+ Layout + Real data)
-    -[x] Gorgeous line (+ Layout + Real data)
+    - [x] Gorgeous scatter (+ Layout + Real data)
+    - [x] Gorgeous line (+ Layout + Real data)
     - Gorgeous time series
 
 - Bars
