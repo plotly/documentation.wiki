@@ -32,7 +32,7 @@ Chart Types
   - Gallery
     - [x] Gorgeous scatter (+ Layout + Real data)
     - [x] Gorgeous line (+ Layout + Real data)
-    - Gorgeous time series
+    - [x] Gorgeous time series
 
 - Bars
   - Simple
