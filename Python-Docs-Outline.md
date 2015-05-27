@@ -204,6 +204,9 @@ Chart Types
   - Gallery
     - https://plot.ly/~chriddyp/631 but without lines
 
+- Axes
+  - Advanced
+    - Custom ticks: http://nbviewer.ipython.org/github/etpinard/plotly-misc-nbs/blob/master/plotly-tickmode-array.ipynb
 - Statistical
   - Quantile plot
   - Control charts
