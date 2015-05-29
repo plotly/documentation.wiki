@@ -60,11 +60,14 @@ Chart Types
 
 - Box
   - Simple
-    - Basic
-    - Basic + Name + Color (Marker)
-    - Horizontal
-    - Underlying Data
-    - Grouped
+    - [x] Basic
+    - [x] Basic + Name + Color (Marker)
+    - [x] Horizontal
+    - [x] Underlying Data
+    - [x] Grouped
+    - _**Should we add horizontal grouped?**_
+
+
 
   - Advanced
     - Outliers
@@ -219,4 +222,4 @@ Chart Types
 - Functions and SymPy
 
 - Style Guide
-  - When to use line shapes
+  - When to use line shapes> 
