@@ -70,9 +70,9 @@ Chart Types
 
 
   - Advanced
-    - Outliers
-    - Suspected Outliers
-    - Mean + Standard Deviation
+    -[x] Outliers
+    -[x] Suspected Outliers
+    -[x] Mean + Standard Deviation
 
   - Gallery
     - ...
