@@ -49,7 +49,7 @@ Chart Types
     - [x] Individual bar colors
 
   - Gallery
-    - Quartile bar chart (First trace has 0 opacity)
+    - [x] Quartile bar chart (First trace has 0 opacity)
     - US Export
     - Mixed bar + scatter
     - Sequential color scale
@@ -70,9 +70,9 @@ Chart Types
 
 
   - Advanced
-    -[x] Outliers
-    -[x] Suspected Outliers
-    -[x] Mean + Standard Deviation
+    - [x] Outliers
+    - [x] Suspected Outliers
+    - [x] Mean + Standard Deviation
 
   - Gallery
     - ...
