@@ -216,6 +216,10 @@ Chart Types
   - Kernel density (1d)
   - Kernel density (2d)
 
+- Interactivity
+  - Different types of hovermode: `'x+name+text'`
+  - Toggling legend traces
+
 - Vector fields and quiver plots
   - (Chelsea is experimenting with adding these to plotly.tools)
 
