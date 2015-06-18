@@ -51,8 +51,8 @@ Chart Types
   - Gallery
     - [x] Quartile bar chart (First trace has 0 opacity)
     - US Export
-    - Mixed bar + scatter
-    - Sequential color scale
+    - [x] Mixed bar + scatter
+    - [x] Sequential color scale
     - Example that adds up to 100%: https://plot.ly/~Dreamshot/440
     - Un-toggled legend entries (visible: legendonly): https://plot.ly/~Dreamshot/440
     - https://plot.ly/~Dreamshot/113.png
@@ -83,13 +83,14 @@ Chart Types
 
 - Bubble Charts
   - Simple
-    - Marker Size
-    - + Color
-    - + Text
+    - [x] Marker Size
+    - [x] + Color 
+    - [x] + Colorbar
+    - [x] + Text
 
   - Advanced
-    - Size ref
-    - Size ref example #2
+    - [x] Size ref
+    - [x] Size ref example #2
     - All attributes that can be lists (Symbols, Lines in Markers)
 
   - Gallery
