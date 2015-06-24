@@ -99,26 +99,26 @@ Chart Types
 
 - Contours
   - Simple
-    - Contour(z=z)
-    - +X, +Y
-    - +Colorscale - Explain which colorscales are available
+    - [x] Contour(z=z)
+    - [x] +X, +Y
+    - [x] +Colorscale - Explain which colorscales are available
 
   - Advanced Contour
-    - Manual/custom contours: size, range,
-    - y0/dy??
-    - Data gaps
+    - [x] Manual/custom contours: size, range,
+    - [x] y0/dy??
+    - [x] Data gaps
 
   - Advanced Styling
-    - Smoothing
-    - Heatmap w Lines
-    - Lines
-    - Custom colorscales
+    - [x] Smoothing
+    - [x] Heatmap w Lines
+    - [x] Lines
+    - [x] Custom colorscales
 
   - Colorbar
-    - Positioning
-    - Titles
-    - Size
-    - Colorbar Ticks
+    - [x] Positioning
+    - [x] Titles
+    - [x] Size
+    - [x] Colorbar Ticks
 
   - Gallery
     - All of the colorscales (using subplots): https://plot.ly/~chris/8523.png
